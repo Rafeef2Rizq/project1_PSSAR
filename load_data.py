@@ -1,0 +1,13 @@
+import pandas as pd
+print("Loading csv..")
+csv_df = pd.read_csv("raw_data/student_coffee_crisis.csv")
+print(csv_df.head())
+print("Loading json..")
+json_df = pd.read_json("raw_data/student_coffee_crisis.json")
+print(json_df.head())
+print("Loading excel..")
+excel_df = pd.read_excel("raw_data/student_coffee_crisis.xlsx")
+print(excel_df.head())
+print("Loading parquet..")
+parquet_df = pd.read_parquet("raw_data/student_coffee_crisis.parquet")
+print(parquet_df.head())
